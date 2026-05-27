@@ -1,10 +1,10 @@
 <?php
 session_start();
 
-if (!empty($_SESSION['jwt'])) {
-    header('Location: ../index.php');
-    exit;
-}
+// if (!empty($_SESSION['jwt'])) {
+//     header('Location: ../index.php');
+//     exit;
+// }
 
 require_once __DIR__ . '/../config/Api.php';
 
